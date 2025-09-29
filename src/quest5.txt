@@ -1,0 +1,5 @@
+1) vim door_management_files/door_configuration/door_1.conf
+2) i
+3) удаляли и заменяли на OPEN STATUS
+4) esc 
+5) :wq
